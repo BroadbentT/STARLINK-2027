@@ -3,7 +3,7 @@
 **ALPHA RELEASE | Satellite Cybersecurity Research Toolkit**
 
 <p align="center">
-  <img src="https://github.com/BroadbentT/STARLINK/blob/main/Neon%20Satellite%20Exploitation%20Command%20Center.png" alt="STARLINK Command Centre">
+  <img src="https://github.com/BroadbentT/STARLINK-2027/blob/main/Starlink%202027%20Cyberpunk%20Control%20Room.png">
 </p>
 
 ## COMMAND CENTRE FOR REMOTE SATELLITE ANALYSIS
